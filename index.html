@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rob's Soccer Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f8f8f8;
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+    }
+
+    /* Header */
+    header {
+      position: relative;
+      background-image: url('https://images.sbs.com.au/dims4/default/cf3205d/2147483647/strip/true/crop/1778x1000+0+0/resize/1280x720!/quality/90/?url=http:%2F%2Fsbs-au-brightspot.s3.amazonaws.com%2Fb0%2F61%2F82c849544d87b0915fe4499a03e2%2Fa-general-view-of-lusail-stadium-before-the-2022-fifa-world-cup-final.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 40px 20px; /* Smaller header */
+    }
+
+    header .overlay {
+      background-color: rgba(0, 0, 0, 0.5);
+      display: inline-block;
+      padding: 30px 20px; /* Smaller overlay */
+      border-radius: 10px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em; /* Smaller font */
+      text-shadow: 2px 2px 6px black;
+    }
+
+    header p {
+      font-size: 1em; /* Smaller text */
+      text-shadow: 1px 1px 4px black;
+    }
+
+    /* Layout */
+    main {
+      display: flex;
+      flex: 1;
+    }
+
+    nav {
+      background-color: #0055a4;
+      width: 220px;
+      min-width: 200px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 10px 0;
+      font-weight: bold;
+      width: 100%;
+      text-align: center;
+      padding: 10px 0;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #003d7a;
+    }
+
+    section {
+      flex: 1;
+      padding: 30px;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2em;
+      color: #0055a4;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      justify-items: center;
+    }
+
+    .item {
+      background: white;
+      border-radius: 12px;
+      width: 220px;
+      padding: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+
+    .item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .item h3 {
+      margin: 0 0 10px 0;
+      font-size: 1.2em;
+      color: #333;
+    }
+
+    .item p {
+      font-size: 1em;
+      color: #555;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      main {
+        flex-direction: column;
+      }
+      nav {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 10px 0;
+      }
+      nav a {
+        margin: 0;
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="overlay">
+      <h1>Rob's Soccer Shop</h1>
+      <p>The home of Soccer in Los Angeles! Prepare for the 2026 World Cup and represent your favorite team or player!</p>
+    </div>
+  </header>
+
+  <main>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="join.html">Join the Team</a>
+      <a href="login.html">Login</a>
+    </nav>
+
+    <section>
+      <h2>Shop Soccer Items</h2>
+      <div class="products">
+        <div class="item">
+          <img src="https://www.si.com/.image/t_share/MTkxMTk2ODg5NjI0MjI1MDAz/al-rihla.webp" alt="Soccer Ball">
+          <h3>Official Match Ball</h3>
+          <p>High-quality FIFA-approved match ball.<br>$79.99</p>
+        </div>
+
+        <div class="item">
+          <img src="https://i.pinimg.com/736x/46/68/8d/46688dc44fd2f1acd5a12574b4348f94.jpg" alt="Soccer Cleats">
+          <h3>Pro Soccer Cleats</h3>
+          <p>Lightweight cleats for speed and comfort.<br>$120.99</p>
+        </div>
+
+        <div class="item">
+          <img src="https://immigrationnewscanada.ca/wp-content/uploads/2025/01/Toronto-to-host-the-FIFA-World-Cup-2026-930x620.jpg?crop=1" alt="Shin Guards">
+          <h3>World Cup Replica</h3>
+          <p>Become the World Champion with your own trophy!<br>$150</p>
+        </div>
+
+        <div class="item">
+          <img src="https://st1.uvnimg.com/e8/ac/84adca574839af3c0c6047193c69/331511736-1263952677527399-1128891320785010450-n.jpeg" alt="LA Galaxy Jersey">
+          <h3>LA Galaxy Jersey</h3>
+          <p>Represent Los Angeles with the LA Galaxy Jersey!<br>$89.99</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join the Soccer Family!</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0; 
+      background-color: #f8f8f8; 
+      text-align: center; 
+    }
+
+    header { 
+      background-color: #003366; 
+      color: white; 
+      padding: 20px; 
+    }
+
+    .join-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 30px;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    form { 
+      background: white; 
+      padding: 20px; 
+      border-radius: 8px; 
+      width: 300px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    input { 
+      display: block; 
+      margin: 10px auto; 
+      padding: 8px; 
+      width: 90%; 
+      font-size: 1em;
+    }
+
+    button { 
+      background-color: #0055a4; 
+      color: white; 
+      border: none; 
+      padding: 10px 20px; 
+      border-radius: 5px; 
+      cursor: pointer; 
+      font-size: 1em;
+    }
+
+    button:hover { 
+      background-color: #003366; 
+    }
+
+    .player-image {
+      max-width: 400px;
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    p { margin-top: 20px; }
+
+    @media (max-width: 700px) {
+      .join-container {
+        flex-direction: column;
+      }
+      .player-image {
+        max-width: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Join the Soccer Family!</h1>
+  </header>
+
+  <p>Be part of the Los Angeles soccer family. Connect, learn, and share your passion for the game!</p>
+
+  <div class="join-container">
+    <form>
+      <!-- ADDED id attributes -->
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="email" id="email" placeholder="Your Email">
+
+      <!-- ADDED onclick -->
+      <button type="button" onclick="joinTeam()">Join Now</button>
+    </form>
+
+    <img src="https://static1.straitstimes.com.sg/s3fs-public/styles/xxlarge30x20/public/articles/2022/12/19/2022-12-18T183743Z2038617083UP1EICI1FQT7JRTRMADP3SOCCER-WORLDCUP-ARG-FRA-REPORT_1.JPG?VersionId=p7kPyeGGf4Zwb_zCSYSZAGKsUaSL1l6n&itok=FUFLk0pL" alt="Soccer Player Celebrating" class="player-image">
+  </div>
+
+  <p>Already a member? <a href="login.html">Login here</a></p>
+
+  <!-- ADDED JavaScript (nothing else changed) -->
+  <script>
+    function joinTeam() {
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+
+      if (name === "" || email === "") {
+        alert("Please fill out all fields.");
+        return;
+      }
+
+      // "Database" using localStorage
+      localStorage.setItem("memberName", name);
+      localStorage.setItem("memberEmail", email);
+
+      alert("Welcome to the Soccer Family, " + name + "!");
+    }
+  </script>
+
+</body>
+</html>

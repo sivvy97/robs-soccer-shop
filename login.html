@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0; 
+      background-color: #f8f8f8; 
+      text-align: center; 
+    }
+
+    header { 
+      background-color: #003366; 
+      color: white; 
+      padding: 20px; 
+    }
+
+    .login-box {
+      background: white;
+      padding: 30px;
+      margin: 40px auto;
+      width: 300px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    button {
+      background-color: #0055a4;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+
+    button:hover {
+      background-color: #003366;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Login</h1>
+  </header>
+
+  <div class="login-box">
+    <p>Click below to log in</p>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <p>Not a member? <a href="join.html">Join here</a></p>
+
+  <!-- ADDED JavaScript ONLY -->
+  <script>
+    function login() {
+      const name = localStorage.getItem("memberName");
+
+      if (name) {
+        alert("Welcome back, " + name + "!");
+      } else {
+        alert("No account found. Please join first.");
+      }
+    }
+  </script>
+
+</body>
+</html>
